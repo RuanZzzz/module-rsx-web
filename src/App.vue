@@ -60,7 +60,7 @@ onMounted(async () => {
     <header class="site-header">
       <a class="brand" href="#home">
         <span class="brand-dot"></span>
-        <strong>打饺子</strong>
+        <strong>饺子</strong>
       </a>
       <nav>
         <a href="#home">首页</a>
@@ -79,7 +79,7 @@ onMounted(async () => {
       <section id="home" class="hero-section">
         <div class="hero-copy">
           <span class="eyebrow">👋 你好，我是</span>
-          <h1>打饺子</h1>
+          <h1>饺子</h1>
           <h2>一个正在搭建完整交付链路的学习型项目</h2>
           <p>
             这里会展示文章、教学工具和项目实践。管理端负责维护内容，前台门户负责把内容清晰地展示给普通访问者。
@@ -193,7 +193,7 @@ onMounted(async () => {
     </main>
 
     <footer id="contact">
-      <span>© 2026 打饺子. All rights reserved.</span>
+      <span>© 2026 饺子. All rights reserved.</span>
       <a href="#home">回到顶部</a>
     </footer>
   </div>
